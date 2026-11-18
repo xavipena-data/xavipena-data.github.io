@@ -65,7 +65,22 @@
       "thumbnail": "assets/img/projects/costa-brava-tourism.jpg",
       "date": "2026-10-21"
     },
-        {
+    {
+      "id": "coffee-tea-revenue-management",
+      "title": "Coffee & Tea: Revenue Management",
+      "description": "Revenue management on Microsoft Fabric and Power BI for a fictional Catalan coffee and tea company: gross to net, price-volume-mix margin bridge, promotions, customer profitability and a price simulator. All company data is simulated.",
+      "category": "Microsoft Fabric",
+      "featured_category": "fabric",
+      "tags": ["Microsoft Fabric", "Power BI", "DAX", "Python", "Direct Lake", "Revenue management"],
+      "featured": true,
+      "home": false,
+      "link": "https://github.com/xavipena-data/coffee-tea-revenue-management",
+      "thumbnail": "assets/img/projects/coffee-tea-revenue-management.jpg",
+      "date": "2026-11-18"
+    }
+  ],
+    "projects": [
+    {
       "id": "bicing-fabric",
       "title": "Bicing Station Availability on Microsoft Fabric",
       "description": "End-to-end analytics on Microsoft Fabric: where and when Bicing stations run empty, a Direct Lake Power BI report and a model that predicts an empty station one hour ahead.",
@@ -78,6 +93,5 @@
       "thumbnail": "assets/img/projects/bicing-fabric.jpg",
       "date": "2026-11-14"
     }
-  ],
-  "projects": []
+  ]
 }
