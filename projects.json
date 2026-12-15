@@ -93,5 +93,19 @@
       "thumbnail": "assets/img/projects/bicing-fabric.jpg",
       "date": "2026-11-14"
     }
+    ,
+   {
+      "id": "f1-qualifying-tableau",
+      "title": "Does Qualifying Decide the Race?",
+      "description": "Interactive Tableau Public dashboard on Formula 1 from 1950 to 2026: how much the starting grid explains the finishing order, and which drivers and constructors beat the grid once era and circuit are accounted for. Data from F1DB.",
+      "category": "Tableau",
+      "featured_category": "tableau",
+      "tags": ["Tableau", "Python", "Formula 1", "F1DB"],
+      "featured": true,
+      "home": false,
+      "link": "https://github.com/xavipena-data/f1-qualifying-tableau",
+      "thumbnail": "assets/img/projects/f1-qualifying-tableau.jpg",
+      "date": "2026-12-15"
+    }
   ]
 }
